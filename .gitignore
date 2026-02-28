@@ -1,0 +1,8 @@
+# Claude Code internals
+.credentials.json
+*.jsonl
+history.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
